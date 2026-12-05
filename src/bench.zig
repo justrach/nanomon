@@ -28,6 +28,8 @@ pub fn main(init: std.process.Init) !void {
     const mode = if (args.len > 3) args[3] else "compare";
     if (!std.mem.eql(u8, mode, "compare") and !std.mem.eql(u8, mode, "reference") and !std.mem.eql(u8, mode, "cached")) return error.InvalidMode;
     if (tracing) std.debug.print("{{\"kind\":\"profile_environment\",\"qos_class\":{d},\"paced\":{}}}\n", .{ qos_class_self(), paced });
+    // The app's fonts, once; run() is called per page and repeat.
+    _ = theme.registerFonts();
     for (std.enums.values(app.Page)) |page| {
         if (only != null and page != only.?) continue;
         for (0..repeats) |rep| {

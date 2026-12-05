@@ -1,9 +1,34 @@
 //! nanomon's colors: Harness's Codegraff palettes, as nanoterm's (warm
 //! charcoal or cream, amber for what is chosen, rust, sage, gold, slate
-//! and violet for the parts of the machine), Geist for words and
-//! JetBrains Mono for figures; light or dark as the system is.
+//! and violet for the parts of the machine), Nanosans for words and
+//! Nanosans Mono for figures; light or dark as the system is.
 const nanoui = @import("nanoui");
 const Color = nanoui.ui.Color;
+
+/// Nanosans and Nanosans Mono 0.0.3 (justrach/nanofont), the four weights
+/// nanomon draws; no italics, which nanoui slants when a face has none.
+/// Embedded, so they need no install. THIRD_PARTY_NOTICES.md has the licence.
+const fonts = [_][]const u8{
+    @embedFile("fonts/Nanosans-Regular.ttf"),
+    @embedFile("fonts/Nanosans-Medium.ttf"),
+    @embedFile("fonts/Nanosans-SemiBold.ttf"),
+    @embedFile("fonts/Nanosans-Bold.ttf"),
+    @embedFile("fonts/NanosansMono-Regular.ttf"),
+    @embedFile("fonts/NanosansMono-Medium.ttf"),
+    @embedFile("fonts/NanosansMono-SemiBold.ttf"),
+    @embedFile("fonts/NanosansMono-Bold.ttf"),
+};
+
+/// Brings Nanosans in before the first window, once per process (nanoui's
+/// registry counts a repeat as another font). Whether every file did; one
+/// that does not leaves its family to the system's font.
+pub fn registerFonts() bool {
+    var all = true;
+    for (fonts) |bytes| {
+        if (!nanoui.ui.registerFont(bytes)) all = false;
+    }
+    return all;
+}
 
 pub const Colors = struct {
     sidebar: Color,
@@ -142,7 +167,7 @@ pub fn ui(dark: bool) nanoui.ui.Theme {
     t.track = k.control;
     t.danger = k.red;
     t.success = k.green;
-    t.font = "Geist";
-    t.mono_font = "JetBrains Mono";
+    t.font = "Nanosans";
+    t.mono_font = "Nanosans Mono";
     return t;
 }

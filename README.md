@@ -28,7 +28,7 @@
 nanomon shows every process, the machine's CPU, memory, GPU, disk and network
 over the last minute to hour, and what each app is using. It works out of the
 box: no helper, no daemon, no admin rights. Its colors are amber, rust, sage,
-slate and violet on warm charcoal or cream, set in Geist and JetBrains Mono.
+slate and violet on warm charcoal or cream, set in Nanosans and Nanosans Mono.
 
 ## Storage & worktrees (v0.1.13)
 
@@ -42,6 +42,8 @@ previews](docs/storage.md). Available starting with v0.1.13.
 
 Source is pinned to **nanoui 0.14.6**, current main commit
 `579fb4114cd22ae23993d19f477ad2f0d298ef9e`; icons use its explicit square frames.
+Its typefaces, [Nanosans and Nanosans Mono](https://github.com/justrach/nanofont)
+0.0.3, are embedded in the binary, so there is nothing to install.
 
 ## Download
 
