@@ -217,6 +217,7 @@ pub fn main(init: std.process.Init) !void {
     defer a.deinit();
     try data.fill(&a);
     var d: Director = .{ .a = &a, .dark = dark };
+    _ = theme.registerFonts();
     var t: ui.Tester = undefined;
     try t.init(gpa, .init(&d, Director.view), .{ .width = scenes.width, .height = scenes.height, .scale = scale, .theme = theme.ui(false) });
     defer t.deinit();

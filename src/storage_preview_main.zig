@@ -1,10 +1,12 @@
 //! Standalone native feature previews; synthetic data, no real scanning.
 const std = @import("std");
 const App = @import("app.zig").App;
+const theme = @import("theme.zig");
 
 pub fn main(init: std.process.Init) !void {
     const args = try init.minimal.args.toSlice(init.arena.allocator());
     if (args.len != 2) return error.ExpectedOutputDirectory;
+    _ = theme.registerFonts();
     var a: App = .init(init.gpa, init.io);
     defer a.deinit();
     try @import("video_data.zig").fill(&a);

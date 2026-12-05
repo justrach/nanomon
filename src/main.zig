@@ -6,6 +6,7 @@ const std = @import("std");
 const nanoui = @import("nanoui");
 const App = @import("app.zig").App;
 const menubar = @import("menubar.zig");
+const theme = @import("theme.zig");
 
 pub fn main(init: std.process.Init) !void {
     const args = try init.minimal.args.toSlice(init.arena.allocator());
@@ -23,6 +24,8 @@ pub fn main(init: std.process.Init) !void {
     a.listen(null);
     a.agents.configure(init, args);
     if (menubar.supported) a.clock = menubar.clock;
+    // Nanosans, embedded: before the first window and the menu bar's panel.
+    _ = theme.registerFonts();
     a.openWindow();
     // No trays, updater/cache work or activation in dev/headless checks.
     if (app.flags.hidden) return app.run();

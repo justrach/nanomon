@@ -35,3 +35,17 @@ that license. Without graff installed, the bubble says graff isn't installed; th
 
 nanomon's MIT license covers nanomon's own code. It does not extend to CodeGraff,
 Harness or graff.
+
+## Nanosans and Nanosans Mono (SIL Open Font License 1.1)
+
+nanomon embeds [Nanosans and Nanosans Mono](https://github.com/justrach/nanofont)
+0.0.3 (tag `v0.0.3`, commit
+`b7f284a7595c94dc00ce82c5954e987827139d32`): the four upright weights of
+each, in `src/fonts/`. Copyright 2026 The Nanosans Project Authors.
+Nanosans is derived from [Geist](https://github.com/vercel/geist-font),
+Copyright 2024 The Geist Project Authors. Nanosans Mono is a modified version
+of [Google Sans Code](https://github.com/googlefonts/googlesans-code),
+Copyright 2025 The Google Sans Code Project Authors; "Google Sans Code" is a
+trademark of Google LLC, and Nanosans Mono is not affiliated with or endorsed
+by Google. All are licensed under the SIL Open Font License 1.1, kept verbatim
+in [`third_party/licenses/Nanosans-OFL.txt`](third_party/licenses/Nanosans-OFL.txt).
