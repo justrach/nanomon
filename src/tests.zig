@@ -86,7 +86,7 @@ pub fn open(t: *ui.Tester, name: []const u8) !void {
     t.settle(1);
 }
 
-test "Nanosans is embedded: every file registers, and the theme names its families" {
+test "nanofont is embedded: every file registers, and the theme names its families" {
     try std.testing.expect(theme.registerFonts());
     try std.testing.expectEqualStrings("Nanosans", theme.ui(false).font.?);
     try std.testing.expectEqualStrings("Nanosans Mono", theme.ui(false).mono_font.?);

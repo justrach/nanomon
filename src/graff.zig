@@ -1,4 +1,4 @@
-//! The graff bubble's errand: ask graff (Codegraff's agent) a question
+//! The graff bubble's errand: ask graff (CodeGraff's terminal agent) a question
 //! about the machine, one-shot (`graff -p`), with its local tools turned
 //! off (`--no-local-tools`: no shell, no files) and from an empty
 //! temporary directory, so it can answer but not act; read its answer as

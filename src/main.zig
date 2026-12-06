@@ -24,7 +24,7 @@ pub fn main(init: std.process.Init) !void {
     a.listen(null);
     a.agents.configure(init, args);
     if (menubar.supported) a.clock = menubar.clock;
-    // Nanosans, embedded: before the first window and the menu bar's panel.
+    // nanofont, embedded: before the first window and the menu bar's panel.
     _ = theme.registerFonts();
     a.openWindow();
     // No trays, updater/cache work or activation in dev/headless checks.

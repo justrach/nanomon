@@ -34,7 +34,7 @@ rm -rf "$out"
 mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources"
 cp "zig-out/bin/$app" "$bundle/Contents/MacOS/$app"
 cp macos/AppIcon.icns "$bundle/Contents/Resources/AppIcon.icns"
-# The embedded Nanosans fonts are under the SIL OFL, which travels with them.
+# The embedded nanofont files are under the SIL OFL, which travels with them.
 cp third_party/licenses/Nanosans-OFL.txt "$bundle/Contents/Resources/Nanosans-OFL.txt"
 cat > "$bundle/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>

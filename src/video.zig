@@ -9,7 +9,7 @@
 //!       -pix_fmt bgra -s 1920x1080 -r 30 -i - -pix_fmt yuv420p out.mp4
 //!     zig-out/bin/nanomon-video --still=16.5:/tmp/frame.png   # one frame
 //!     zig-out/bin/nanomon-video --cues    # when clicks and cuts come
-//!     zig-out/bin/nanomon-video --dark    # Codegraff Dark around the windows
+//!     zig-out/bin/nanomon-video --dark    # CodeGraff Dark around the windows
 const std = @import("std");
 const nanoui = @import("nanoui");
 const ui = nanoui.ui;

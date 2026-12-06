@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws nanomon's app icon, a small cell graph in Codegraff colors (amber
+"""Draws nanomon's app icon, a small cell graph in CodeGraff colors (amber
 over rust on warm charcoal), and writes AppIcon.icns beside this file.
 Needs Pillow and macOS's iconutil. Usage: python3 macos/make-icon.py"""
 import os, subprocess, tempfile

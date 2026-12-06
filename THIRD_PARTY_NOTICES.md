@@ -10,13 +10,13 @@ nanomon is built on [nanoui](https://github.com/justrach/nanoui), Copyright (c)
 mygo (MIT) and GPUI (Apache 2.0) in its
 [`THIRD_PARTY_NOTICES.md`](https://github.com/justrach/nanoui/blob/main/THIRD_PARTY_NOTICES.md).
 
-## CodeGraff and Harness (external license)
+## CodeGraff (external license)
 
 nanomon uses these from [CodeGraff](https://github.com/justrach/codegraff) and
-[Harness](https://github.com/justrach/harness):
+the CodeGraff app ([source](https://github.com/justrach/harness)):
 
-- **The Codegraff Dark and Light palettes** (`src/theme.zig`), after
-  [Harness](https://github.com/justrach/harness).
+- **The CodeGraff Dark and Light palettes** (`src/theme.zig`), after
+  the CodeGraff app.
 - **graff in the bubble**: nanomon runs the `graff` you have installed as its
   own program (`graff -p --no-local-tools`). It does not bundle or modify
   graff.
@@ -28,24 +28,25 @@ here as the original, verbatim, in
 [`third_party/licenses/CodeGraff-LICENSE.txt`](third_party/licenses/CodeGraff-LICENSE.txt)
 (from CodeGraff
 [`389b261`](https://github.com/justrach/codegraff/blob/389b26182fef0b8070d9a976505286d693876b6c/LICENSE)).
-Harness is distributed under the same modified AGPLv3 terms.
+The CodeGraff app is distributed under the same modified AGPLv3 terms.
 
 The graff features work only with graff, which you install separately under
 that license. Without graff installed, the bubble says graff isn't installed; the rest of nanomon works as usual.
 
 nanomon's MIT license covers nanomon's own code. It does not extend to CodeGraff,
-Harness or graff.
+the CodeGraff app or graff.
 
-## Nanosans and Nanosans Mono (SIL Open Font License 1.1)
+## nanofont (SIL Open Font License 1.1)
 
-nanomon embeds [Nanosans and Nanosans Mono](https://github.com/justrach/nanofont)
+nanomon embeds [nanofont](https://github.com/justrach/nanofont)
 0.0.3 (tag `v0.0.3`, commit
 `b7f284a7595c94dc00ce82c5954e987827139d32`): the four upright weights of
-each, in `src/fonts/`. Copyright 2026 The Nanosans Project Authors.
-Nanosans is derived from [Geist](https://github.com/vercel/geist-font),
-Copyright 2024 The Geist Project Authors. Nanosans Mono is a modified version
+the UI and mono faces, in `src/fonts/`. The files keep their family names
+(`Nanosans`, `Nanosans Mono`) so font registration still matches. Copyright 2026 The Nanosans Project Authors.
+nanofont is derived from [Geist](https://github.com/vercel/geist-font),
+Copyright 2024 The Geist Project Authors. The mono face is a modified version
 of [Google Sans Code](https://github.com/googlefonts/googlesans-code),
 Copyright 2025 The Google Sans Code Project Authors; "Google Sans Code" is a
-trademark of Google LLC, and Nanosans Mono is not affiliated with or endorsed
+trademark of Google LLC, and nanofont is not affiliated with or endorsed
 by Google. All are licensed under the SIL Open Font License 1.1, kept verbatim
 in [`third_party/licenses/Nanosans-OFL.txt`](third_party/licenses/Nanosans-OFL.txt).
