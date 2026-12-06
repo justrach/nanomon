@@ -39,7 +39,7 @@ pub const Director = struct {
     cursor_alpha: f32 = 0,
     /// When the pointer last clicked.
     pulse: f32 = -10,
-    /// Codegraff Dark around the windows, else Codegraff Light.
+    /// CodeGraff Dark around the windows, else CodeGraff Light.
     dark: bool = false,
 
     pub fn view(d: *Director, c: *ui.Context) void {

@@ -1,13 +1,14 @@
-//! nanomon's colors: Harness's Codegraff palettes, as nanoterm's (warm
+//! nanomon's colors: the CodeGraff palettes, as nanoterm's (warm
 //! charcoal or cream, amber for what is chosen, rust, sage, gold, slate
-//! and violet for the parts of the machine), Nanosans for words and
-//! Nanosans Mono for figures; light or dark as the system is.
+//! and violet for the parts of the machine), nanofont for words and
+//! nanofont's mono face for figures; light or dark as the system is.
 const nanoui = @import("nanoui");
 const Color = nanoui.ui.Color;
 
-/// Nanosans and Nanosans Mono 0.0.3 (justrach/nanofont), the four weights
+/// nanofont 0.0.3 (justrach/nanofont), the four weights
 /// nanomon draws; no italics, which nanoui slants when a face has none.
 /// Embedded, so they need no install. THIRD_PARTY_NOTICES.md has the licence.
+/// Files keep the Nanosans family names so registration still matches.
 const fonts = [_][]const u8{
     @embedFile("fonts/Nanosans-Regular.ttf"),
     @embedFile("fonts/Nanosans-Medium.ttf"),
@@ -19,7 +20,7 @@ const fonts = [_][]const u8{
     @embedFile("fonts/NanosansMono-Bold.ttf"),
 };
 
-/// Brings Nanosans in before the first window, once per process (nanoui's
+/// Brings nanofont in before the first window, once per process (nanoui's
 /// registry counts a repeat as another font). Whether every file did; one
 /// that does not leaves its family to the system's font.
 pub fn registerFonts() bool {

@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/images/overview-graff-dark.png" alt="nanomon's overview in Codegraff Dark, with graff suggesting what to quit" width="760">
+  <img src="docs/images/overview-graff-dark.png" alt="nanomon's overview in CodeGraff Dark, with graff suggesting what to quit" width="760">
 </p>
 
 <h1 align="center">nanomon</h1>
 
 <p align="center">A small, smooth activity monitor for your Mac, with graff in the corner.</p>
 
-<p align="center">Built on <a href="https://github.com/justrach/nanoui"><strong>nanoui</strong></a>, in Harness's Codegraff colors.</p>
+<p align="center">Built on <a href="https://github.com/justrach/nanoui"><strong>nanoui</strong></a>, in CodeGraff colors.</p>
 
 <p align="center">
   <img alt="macOS · Linux" src="https://img.shields.io/badge/macOS%20·%20Linux-555">
@@ -28,7 +28,7 @@
 nanomon shows every process, the machine's CPU, memory, GPU, disk and network
 over the last minute to hour, and what each app is using. It works out of the
 box: no helper, no daemon, no admin rights. Its colors are amber, rust, sage,
-slate and violet on warm charcoal or cream, set in Nanosans and Nanosans Mono.
+slate and violet on warm charcoal or cream, set in nanofont.
 
 ## Storage & worktrees (v0.1.13)
 
@@ -42,8 +42,8 @@ previews](docs/storage.md). Available starting with v0.1.13.
 
 Source is pinned to **nanoui 0.14.6**, current main commit
 `579fb4114cd22ae23993d19f477ad2f0d298ef9e`; icons use its explicit square frames.
-Its typefaces, [Nanosans and Nanosans Mono](https://github.com/justrach/nanofont)
-0.0.3, are embedded in the binary, so there is nothing to install.
+Its typeface, [nanofont](https://github.com/justrach/nanofont)
+0.0.3, is embedded in the binary, so there is nothing to install.
 
 ## Download
 
@@ -139,7 +139,7 @@ include MCP or agent setup.
 ## Pages
 
 <p align="center">
-  <img src="docs/images/cpu-light.png" width="49%" alt="The CPU page in Codegraff Light: processor load as cell graphs, cores by kind, activity">
+  <img src="docs/images/cpu-light.png" width="49%" alt="The CPU page in CodeGraff Light: processor load as cell graphs, cores by kind, activity">
   <img src="docs/images/marked-light.png" width="49%" alt="The Processes page with four processes marked to quit together">
 </p>
 
@@ -350,7 +350,8 @@ keep CodeGraff's original **modified AGPLv3**, kept verbatim in
   into app, wired, compressed and cached, % CPU as a share of one core, and
   the quit sheet. [rea](https://github.com/morluto/rea) helped show how
   Activity Monitor gets its figures.
-- **[Harness](https://github.com/justrach/harness):** the Codegraff colors,
-  and [graff](https://github.com/justrach/codegraff), the agent in the bubble.
+- **the CodeGraff app:** the CodeGraff colors. Source is still at
+  [justrach/harness](https://github.com/justrach/harness).
+- **[graff](https://github.com/justrach/codegraff):** the agent in the bubble.
 
 <p align="center"><sub>Built in Zig 0.17 on <a href="https://github.com/justrach/nanoui">nanoui</a> · <a href="LICENSE">MIT</a> · <a href="THIRD_PARTY_NOTICES.md">third-party notices</a></sub></p>
