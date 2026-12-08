@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .nanoui = .{
-            .url = "git+https://github.com/justrach/nanoui#579fb4114cd22ae23993d19f477ad2f0d298ef9e",
-            .hash = "nanoui-0.14.6-we0KMYrDQwD3BB0rVUDlHfF-f8b0KuLbhPI6o6yjitIS",
+            .url = "git+https://github.com/justrach/nanoui#b4ffde832bedb0d20522ad94fe0a95367e5e8c97",
+            .hash = "nanoui-0.14.15-we0KMfvmagD6WPbe_mun1O_DgDAieuX8UyU7hCYVyoDM",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src" },
